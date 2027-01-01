@@ -5,132 +5,100 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Prasanna Agarwal, Robotics Engineer</title>
 <meta name="description" content="Prasanna Agarwal: mobile robotics, autonomous navigation, trajectory planning. Based in Dortmund.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="site-header">
-  <a href="#" class="wordmark">Prasanna Agarwal.</a>
-  <a class="cv-link" href="Prasanna_Agarwal_CV.pdf" target="_blank" rel="noopener">view CV</a>
+  <a href="index.html" class="wordmark">Prasanna Agarwal</a>
+  <nav aria-label="Main">
+    <a href="index.html#experience">Experience</a>
+    <a href="index.html#work">Projects</a>
+    <a href="index.html#education">Education</a>
+    <a href="index.html#contact">Contact</a>
+    <a class="cv-link" href="Prasanna_Agarwal_CV.pdf" target="_blank" rel="noopener">View CV</a>
+  </nav>
 </header>
 
 <main>
-
-  <!-- HERO -->
   <section class="hero">
-    <p class="hero-lede">I have a strong pull toward robots that can find their own way through a room, a forest path, or a shipping container full of mist.</p>
-
-    <div class="word-collage" aria-hidden="false">
-      <span class="cw cw-a">autonomous</span>
-      <span class="cw cw-b">robotics</span>
-      <span class="cw cw-c">robotics</span>
-      <span class="cw cw-dash">in navigation</span>
-      <span class="cw cw-dash">in planning</span>
-      <span class="cw cw-final">engineer</span>
-      <span class="cw cw-caption">based in Dortmund</span>
-    </div>
-
-    <p class="tip-hint">tap the underlined words below for a sneak peek</p>
-  </section>
-
-  <!-- MY STORY -->
-  <section id="about" class="story reveal">
-    <div class="section-kicker">my story</div>
-    <h2>I'd rather teach a robot to think than tell it exactly what to do.</h2>
-
-    <div class="story-body">
-      <p>I'm a Master's student in Automation and Robotics at
-        <button class="term" data-tip="Technical University Dortmund, Germany, where I'm finishing my Master's.">TU Dortmund</button>,
-        working across mobile robotics, autonomous navigation, and ROS2. It started with a
-        <button class="term" data-tip="B.Tech in Mechatronics Engineering, SRM Institute of Science and Technology, Chennai. Graduated May 2022.">Mechatronics degree in Chennai</button>,
-        and it's slowly narrowed into one obsession: getting a robot to plan and hold a good path through a messy, real environment.
-      </p>
-      <p>My thesis trains a
-        <button class="term" data-tip="A generative approach that learns to denoise random paths into smooth, collision-aware trajectories, trained on BiRRT-sampled paths.">hierarchical diffusion planner</button>
-        on expert paths from a ROS2 SLAM map of a TurtleBot environment, graded
-        <button class="term" data-tip="In Germany, 1.0 is the best possible grade and 4.0 is the minimum passing grade, so lower numbers mean a better result. 1.3 translates to sehr gut (very good).">1.3 (sehr gut)</button>.
-        Outside the thesis, I've built sensing for a robot that has to see through mist and blower noise inside an industrial shipping container, and taught another robot to follow spoken commands across a room.
-      </p>
-    </div>
-  </section>
-
-  <!-- MY EDUCATION -->
-  <section id="education" class="education reveal">
-    <div class="section-kicker">my education</div>
-    <h2>Still very much in school, in the best way.</h2>
-
-    <div class="education-list">
-      <div class="education-item">
-        <div class="education-head">
-          <h3>M.Sc. Automation and Robotics</h3>
-          <span class="education-dates">Present</span>
-        </div>
-        <p class="education-org">Technical University Dortmund, Dortmund, Germany</p>
-        <p class="education-detail">Overall degree grade: 2.5 (Germany grades on a 1.0 to 4.0 scale, where 1.0 is best and 4.0 is the lowest passing grade).</p>
-        <p class="education-detail">Relevant coursework: Modelling and Control of Robotic Manipulators, Control Theory and Application, Computer Systems, Mobile Robots, Network Mobile Robot Systems, Process Control, Online Problems, Automated Driving, 3D Computer Vision, Intensive Course in Statistics for Researchers in Engineering Sciences, Application of Robots.</p>
-      </div>
-      <div class="education-item">
-        <div class="education-head">
-          <h3>B.Tech Mechatronics Engineering</h3>
-          <span class="education-dates">Graduated May 2022</span>
-        </div>
-        <p class="education-org">SRM Institute of Science and Technology, Chennai, India</p>
-        <p class="education-detail">GPA 8.97/10 (10 being the best possible grade).</p>
+    <div>
+      <h1>Robotics software engineer for navigation, planning and perception</h1>
+      <p class="hero-lede">I'm Prasanna Agarwal, an M.Sc. graduate in Automation and Robotics from TU Dortmund. I build ROS 2 systems that help mobile robots map, localize and plan paths. Based in Dortmund and open to robotics roles.</p>
+      <div class="actions">
+        <a class="button" href="Prasanna_Agarwal_CV.pdf" target="_blank" rel="noopener">View CV</a>
+        <a class="button button--quiet" href="mailto:prasanna23ag@gmail.com">Email me</a>
       </div>
     </div>
-
-    <div class="languages-block">
-      <h4>Languages</h4>
-      <div class="languages-list">
-        <span><strong>English</strong>: professional proficiency</span>
-        <span><strong>German</strong>: intermediate proficiency (B1)</span>
-        <span><strong>Hindi</strong>: native proficiency</span>
-      </div>
+    <figure class="hero-figure">
+      <a href="projects/thesis/"><img src="projects/thesis/thesis-result-rollout.png" alt="A diffusion-planned path across a SLAM occupancy map, coloured from blue at the start to red at the goal"></a>
+      <figcaption>A path from my thesis planner on a SLAM map, blue at the start and red at the goal.</figcaption>
+    </figure>
+  </section>
+  <section id="about" class="block">
+    <h2>About</h2>
+    <div class="block-body">
+      <p>I work on mobile robotics and autonomous navigation with ROS 2. My interest is in getting a robot to plan and hold a good path through a messy, real environment.</p>
+      <p>My Master's thesis at TU Dortmund trained a hierarchical diffusion planner on Bi-RRT expert paths from a ROS 2 SLAM map of a TurtleBot environment, and was graded 1.3 (very good; 1.0 is best). I have also built perception for a container-cleaning robot and voice control for a simulated mobile robot.</p>
     </div>
   </section>
-
-  <!-- MY EXPERIENCE -->
-  <section id="experience" class="experience reveal">
-    <div class="section-kicker">my experience</div>
-    <h2>Where I've actually gotten my hands dirty.</h2>
-
-    <div class="experience-list">
+  <section id="experience" class="block">
+    <h2>Experience</h2>
+    <div class="block-body">
+<div class="experience-list">
 
       <article class="experience-item">
         <div class="experience-head">
           <h3>Robotics Software Engineer (Internship)</h3>
-          <span class="experience-dates">July 2026 to September 2026</span>
+          <span class="experience-dates">Jul 2026 – Sep 2026</span>
         </div>
-        <p class="experience-org">MCS Robotics · Helsingborg, Sweden</p>
-        <p class="experience-summary">Worked on the robotics and perception side: stereo vision, LiDAR mapping, simulation, and ROS 2 control on an NVIDIA Jetson.</p>
-        <p class="experience-summary">MCS Robotics builds autonomous systems that replace manual container cleaning, work that's traditionally slow, costly, and hazardous for workers. Their system, the Box Cleaner, cleans the inside of shipping containers with high-pressure water and air, and the company has partnered with Micropolis and the Port of Helsingborg to develop and test it.</p>
+        <p class="experience-org">MCS Robotics, Helsingborg, Sweden</p>
+        <p>MCS Robotics builds autonomous systems that replace manual container cleaning, work that is traditionally slow, costly and hazardous. Their Box Cleaner cleans the inside of shipping containers with high-pressure water and air, and the company has partnered with Micropolis and the Port of Helsingborg to develop and test it. I worked on the robot's perception, mapping, simulation and ROS 2 control on an NVIDIA Jetson.</p>
+        <p><strong>The problem:</strong> LiDAR returns scatter off the mist thrown up by the cleaning jets, and ultrasound drowns in blower noise. The interference is constant, so there is no clear gap to sense through.</p>
+        <p><strong>My approach:</strong> build a 3D map of the container from LiDAR and a TP-Link camera in advance, so the robot can localize against known wall geometry instead of trusting noisy live returns.</p>
 
-        <p><strong>The problem:</strong> LiDAR returns scatter off the airborne mist thrown up by the cleaning jets; ultrasound drowns in blower noise. There's no gap in the spray to sense around: the interference is constant.</p>
-        <p><strong>My focus:</strong> Rather than fight the sensors the environment defeats, I built a 3D map of the container from LiDAR and a TP-Link camera in advance, so the robot can localize against known wall geometry instead of trusting live noisy returns. That's <code>mcs_mapping</code>, a ROS2 package with an ICP pipeline running on Jetson.</p>
-        <p><strong>What I built:</strong></p>
-        <ul class="experience-bullets">
-          <li><strong>Pre-mapped localization:</strong> <code>mcs_mapping</code>, a ROS 2 package doing scan-to-map ICP (Kabsch alignment via SVD) with voxel downsampling and incremental map merging, producing 3D maps of container interiors from a Hesai LiDAR.</li>
-          <li><strong>Stereo doorway perception:</strong> a Python/OpenCV pipeline on Jetson measuring distance, lateral offset and steering angle to the container door from a fisheye camera pair, with gate width validated to 10-20 mm against tape measurement.</li>
-          <li><strong>Independent cross-check:</strong> stereo distance validated against a ground-plane homography method: +0.98 correlation and 4 mm mean difference over a 500-frame run.</li>
-          <li><strong>Stream debugging:</strong> traced a 5.8-second misalignment between two RTSP camera streams to stale decoder buffer entries, confirmed by both image correlation and packet bookkeeping.</li>
-          <li><strong>Simulation test bed:</strong> a Gazebo model from a self-authored, CAD-derived URDF with four-wheel drive and steering via ros2_control, plus a simulated LiDAR running RTAB-Map, so the team can test mapping with no hardware in the loop.</li>
-          <li><strong>Safety stop:</strong> a dual-signal stop combining LiDAR range gating with optical-flow looming detection.</li>
+        <h4>LiDAR mapping and localization</h4>
+        <ul>
+          <li>Developed <code>mcs_mapping</code>, a standalone ROS 2 package, and deployed it on the Jetson.</li>
+          <li>Implemented scan-to-map ICP, using Kabsch alignment via SVD, with voxel downsampling and incremental map merging.</li>
+          <li>Produced 3D <code>.pcd</code> maps of container interiors from a Hesai JT128 LiDAR.</li>
         </ul>
-        <p><strong>The stack:</strong> Hesai JT128 LiDAR, fisheye stereo cameras, TP-Link camera, ICP, visual odometry with ORB feature matching, OpenCV, ROS2, ros2_control, Gazebo, RTAB-Map, Jetson.</p>
-        <p><strong>Where I left it:</strong> Remaining mapping artifacts to debug, with mmWave radar identified as a longer-term answer to the mist problem itself.</p>
+
+        <h4>Stereo doorway perception</h4>
+        <ul>
+          <li>Built a Python/OpenCV pipeline on the Jetson for a fisheye camera pair, covering calibration, fisheye rectification and depth.</li>
+          <li>Measured distance, lateral offset and steering angle to the container door.</li>
+          <li>Validated against tape measurements: gate width to 10–20 mm and stereo baseline to 3.6 mm.</li>
+          <li>Cross-checked stereo distance against an independent ground-plane homography method: +0.98 correlation and 4 mm mean difference over a 500-frame run.</li>
+        </ul>
+
+        <h4>Camera stream debugging</h4>
+        <ul>
+          <li>Diagnosed a 5.8-second misalignment between two RTSP camera streams by comparing timestamps, analysing image content and tracing the video pipeline.</li>
+          <li>Found the root cause in decoder buffering: FIFO entries were retained for packets that never decoded.</li>
+          <li>Confirmed it independently through image-content correlation and packet bookkeeping, which agreed to the frame.</li>
+          <li>Fixed the buffering and synchronization logic, and verified it with geometric checks and ground-truth measurements.</li>
+        </ul>
+
+        <h4>Simulation, control and safety</h4>
+        <ul>
+          <li>Wrote a URDF from CAD data and built a Gazebo model with four-wheel drive and steering through ros2_control, using bicycle-model kinematics.</li>
+          <li>Simulated a Hesai LiDAR and ran RTAB-Map over it to build and save 3D maps, giving the team a repeatable test bed without hardware.</li>
+          <li>Added a dual-signal safety stop combining LiDAR range gating with optical-flow looming detection.</li>
+        </ul>
+
+        <p><strong>Tools:</strong> ROS 2, ros2_control, Gazebo, RTAB-Map, OpenCV, Python, Docker, NVIDIA Jetson, Hesai JT128 LiDAR, fisheye stereo cameras, TP-Link camera, ICP, visual odometry with ORB feature matching.</p>
+        <p><strong>Where I left it:</strong> some mapping artifacts remained to debug, and mmWave radar was identified as a longer-term answer to the mist problem.</p>
         <div class="project-links">
-          <span class="project-link project-link--disabled" title="Codebase is private, but happy to walk through it on request.">Private repo</span>
-          <a href="https://drive.google.com/drive/folders/1SlCidg65zBH02y6t_Sd1YKr3TYtQ-ye1?usp=drive_link" class="project-link" target="_blank" rel="noopener">View Photos & Videos ↗</a>
+          <span class="project-link project-link--disabled">Private repo, happy to walk through it on request</span>
+          <a href="https://drive.google.com/drive/folders/1SlCidg65zBH02y6t_Sd1YKr3TYtQ-ye1?usp=drive_link" class="project-link" target="_blank" rel="noopener">View photos and videos</a>
         </div>
       </article>
 
       <article class="experience-item">
         <div class="experience-head">
           <h3>Student Lab Assistant</h3>
-          <span class="experience-dates">Jun 2023 to Oct 2023</span>
+          <span class="experience-dates">Jun 2023 – Oct 2023</span>
         </div>
         <p class="experience-org">Johnson Electric, Halver, Germany</p>
         <ul class="experience-bullets">
@@ -144,7 +112,7 @@
       <article class="experience-item">
         <div class="experience-head">
           <h3>Research Intern</h3>
-          <span class="experience-dates">Jan 2021 to Mar 2021</span>
+          <span class="experience-dates">Jan 2021 – Mar 2021</span>
         </div>
         <p class="experience-org">TATA Ficosa, Pune, India</p>
         <ul class="experience-bullets">
@@ -156,25 +124,23 @@
       </article>
 
     </div>
+  
+    </div>
   </section>
-
-  <!-- MY WORK -->
-  <section id="work" class="work reveal">
-    <div class="section-kicker">my work</div>
-    <h2>Things I've built, broken, and learned from.</h2>
-    <p class="work-lede">Some of this solves a real problem for a real robot. Some of it exists because I wanted to know if it could be done. Tap a project to read the full story.</p>
-
-    <div class="project-list">
+  <section id="work" class="block">
+    <h2>Projects</h2>
+    <div class="block-body">
+<div class="project-list">
 
       <a class="project-card" href="projects/thesis/">
         <div class="project-thumb">
           <img src="projects/thesis/thesis-pipeline.png" alt="Diagram of the hybrid SHD-Bi-RRT execution pipeline" loading="lazy">
         </div>
         <div class="project-text">
-          <span class="project-tag">MSc thesis · grade 1.3</span>
+          <span class="project-tag">Master's thesis, grade 1.3</span>
           <h3>Diffusion-Based Trajectory Planning</h3>
           <p>Teaching a TurtleBot to plan its path with a diffusion model instead of a classical planner.</p>
-          <span class="project-peek">Python · PyTorch · ROS2 · SLAM · Gym</span>
+          <span class="project-stack">Python, PyTorch, ROS2, SLAM, Gym</span>
         </div>
       </a>
 
@@ -183,10 +149,10 @@
           <img src="projects/voice-teleop/voice-rover-demo.gif" alt="TurtleBot3 rover responding to voice commands" loading="lazy">
         </div>
         <div class="project-text">
-          <span class="project-tag">personal project</span>
+          <span class="project-tag">Personal project</span>
           <h3>Voice-Controlled Navigation</h3>
-          <p>Say where to go, and a simulated robot goes there, in whatever accent you've got.</p>
-          <span class="project-peek">ROS2 · Whisper · Gazebo · Python</span>
+          <p>Say where to go, and a simulated robot goes there, across five English and German locales.</p>
+          <span class="project-stack">ROS2, Whisper, Gazebo, Python</span>
         </div>
       </a>
 
@@ -195,10 +161,10 @@
           <img src="projects/pcb-emc/pcb-eye-diagram.png" alt="Eye diagram from eCADSTAR simulation used to assess signal integrity" loading="lazy">
         </div>
         <div class="project-text">
-          <span class="project-tag">project group · WISE 2023/24</span>
+          <span class="project-tag">University project group, 2023/24</span>
           <h3>AI-Based SI/PI/EMC-Compliant PCB</h3>
           <p>Regression and CNN models to predict and classify signal integrity in high-speed PCB circuits.</p>
-          <span class="project-peek">eCADSTAR · TensorFlow · Keras · Streamlit</span>
+          <span class="project-stack">eCADSTAR, TensorFlow, Keras, Streamlit</span>
         </div>
       </a>
 
@@ -207,10 +173,10 @@
           <img src="projects/contour-crafting/contour-crafting-robot.png" alt="The physical contour crafting gantry rig with suspended print head" loading="lazy">
         </div>
         <div class="project-text">
-          <span class="project-tag">bachelor's project</span>
+          <span class="project-tag">Bachelor's project</span>
           <h3>Contour Crafting 3D Printer</h3>
           <p>A downscaled wall-printing system with an IoT-controlled end effector.</p>
-          <span class="project-peek">IoT · Embedded control · Concrete flow management</span>
+          <span class="project-stack">IoT, Embedded control, Concrete flow management</span>
         </div>
       </a>
 
@@ -219,22 +185,21 @@
           <img src="projects/robotics-mini/mini-projects-collage.png" alt="Illustrated collage of the seven mini robot builds: obstacle avoider, line follower, wireless robot, PC-controlled, light sensor, pickup and place, edge detector" loading="lazy">
         </div>
         <div class="project-text">
-          <span class="project-tag">bachelor's projects</span>
+          <span class="project-tag">Bachelor's projects</span>
           <h3>Robotics Mini Projects</h3>
           <p>Seven embedded robot builds: obstacle avoidance, line following, wireless and PC control.</p>
-          <span class="project-peek">IR/LDR sensors · Motor drivers · Embedded C</span>
+          <span class="project-stack">IR/LDR sensors, Motor drivers, Embedded C</span>
         </div>
       </a>
 
     </div>
+  
+    </div>
   </section>
-
-  <!-- MY TOOLKIT -->
-  <section id="toolkit" class="toolkit reveal">
-    <div class="section-kicker">my toolkit</div>
-    <h2>The tools I reach for.</h2>
-
-    <div class="toolkit-list">
+  <section id="toolkit" class="block">
+    <h2>Skills</h2>
+    <div class="block-body">
+<div class="toolkit-list">
       <div class="toolkit-row">
         <span class="toolkit-cat">Robotics &amp; Simulation</span>
         <span class="toolkit-items">ROS1 / ROS2, ros2_control, Gazebo, RViz, SLAM, RTAB-Map, ICP, Motion planning (BiRRT, RRT, A*, RRT*), Nav2, Reinforcement learning, Localization, Pose estimation, Stereo vision, Kinematics &amp; dynamics, Teleoperation</span>
@@ -252,79 +217,46 @@
         <span class="toolkit-items">Git, Docker, GitHub Actions, MLOps, Linux, MATLAB, SolidWorks</span>
       </div>
     </div>
-  </section>
-
-  <!-- CONNECT -->
-  <section id="contact" class="connect reveal">
-    <div class="section-kicker">let's connect</div>
-    <h2>The internet is a big place, but I'm easy enough to find.</h2>
-    <p class="connect-lede">Got a robotics role, a research idea, or a robot that needs to find its own way somewhere? Let's talk.</p>
-
-    <a class="connect-email" href="mailto:prasanna23ag@gmail.com">prasanna23ag@gmail.com</a>
-
-    <div class="connect-links">
-      <a href="https://github.com/Prasanna23-ag" target="_blank" rel="noopener">GitHub ↗</a>
-      <a href="https://www.linkedin.com/in/prasanna-agarwal/" target="_blank" rel="noopener">LinkedIn ↗</a>
-      <a href="https://drive.google.com/drive/u/3/folders/1brGAWYcv9KqmSFkTuWDEpXgMyrgu54ps" target="_blank" rel="noopener">Drive ↗</a>
+  
     </div>
   </section>
-
-</main>
-
-<footer class="site-footer">
-  <div class="footer-grid">
-    <div class="footer-col">
-      <h5>status</h5>
-      <div class="footer-status">
-        <span class="status-dot"></span>
-        <!-- edit this line any time your availability changes -->
-        open to robotics opportunities
+  <section id="education" class="block">
+    <h2>Education</h2>
+    <div class="block-body">
+      <div class="education-item">
+        <div class="experience-head"><h3>M.Sc. Automation and Robotics</h3><span class="experience-dates">Completed 2026</span></div>
+        <p class="experience-org">TU Dortmund University, Germany</p>
+        <p>Overall grade 2.5 and thesis grade 1.3, on the German scale where 1.0 is best and 4.0 is the lowest pass.</p>
+        <p>Coursework: Modelling and Control of Robotic Manipulators, Control Theory and Application, Computer Systems, Mobile Robots, Network Mobile Robot Systems, Process Control, Online Problems, Automated Driving, 3D Computer Vision, Statistics for Researchers in Engineering Sciences, Application of Robots.</p>
+      </div>
+      <div class="education-item">
+        <div class="experience-head"><h3>B.Tech Mechatronics Engineering</h3><span class="experience-dates">Completed May 2022</span></div>
+        <p class="experience-org">SRM Institute of Science and Technology, Chennai, India</p>
+        <p>GPA 8.97 out of 10.</p>
+      </div>
+      <h3 class="sub">Languages</h3>
+      <ul class="languages">
+        <li><strong>English</strong> Professional proficiency</li>
+        <li><strong>German</strong> Intermediate proficiency (B1)</li>
+        <li><strong>Hindi</strong> Native</li>
+      </ul>
+    </div>
+  </section>
+  <section id="contact" class="block">
+    <h2>Contact</h2>
+    <div class="block-body">
+      <p>For robotics roles or research opportunities, email me.</p>
+      <a class="connect-email" href="mailto:prasanna23ag@gmail.com">prasanna23ag@gmail.com</a>
+      <div class="connect-links">
+      <a href="https://github.com/Prasanna23-ag" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/prasanna-agarwal/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://drive.google.com/drive/u/3/folders/1brGAWYcv9KqmSFkTuWDEpXgMyrgu54ps" target="_blank" rel="noopener">Project drive</a>
       </div>
     </div>
-    <div class="footer-col">
-      <h5>navigation</h5>
-      <a href="#about">My Story</a>
-      <a href="#education">My Education</a>
-      <a href="#experience">My Experience</a>
-      <a href="#work">My Work</a>
-      <a href="#toolkit">My Toolkit</a>
-      <a href="#contact">Let's Connect</a>
-    </div>
-    <div class="footer-col">
-      <h5>my projects</h5>
-      <a href="projects/thesis/">Diffusion-Based Trajectory Planning</a>
-      <a href="projects/voice-teleop/">Voice-Controlled Navigation</a>
-      <a href="projects/pcb-emc/">AI-Based SI/PI/EMC-Compliant PCB</a>
-      <a href="projects/contour-crafting/">Contour Crafting 3D Printer</a>
-      <a href="projects/robotics-mini/">Robotics Mini Projects</a>
-    </div>
-    <div class="footer-col footer-col--contact">
-      <h5>find me elsewhere</h5>
-      <a href="mailto:prasanna23ag@gmail.com">prasanna23ag@gmail.com</a>
-      <a href="https://github.com/Prasanna23-ag" target="_blank" rel="noopener">GitHub ↗</a>
-      <a href="https://www.linkedin.com/in/prasanna-agarwal/" target="_blank" rel="noopener">LinkedIn ↗</a>
-      <a href="https://drive.google.com/drive/u/3/folders/1brGAWYcv9KqmSFkTuWDEpXgMyrgu54ps" target="_blank" rel="noopener">Drive ↗</a>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <span id="year"></span> © Prasanna Agarwal
-  </div>
-</footer>
+  </section>
+</main>
 
-<div class="tooltip" id="tooltip" role="tooltip"></div>
-
-<div class="bot-mascot" aria-hidden="true">
-  <svg viewBox="0 0 60 60">
-    <line class="bot-antenna" x1="30" y1="6" x2="30" y2="14"/>
-    <circle class="bot-tip" cx="30" cy="5" r="3.5"/>
-    <rect class="bot-body" x="10" y="14" width="40" height="34" rx="8"/>
-    <circle class="bot-eye" cx="23" cy="31" r="4"/>
-    <circle class="bot-eye" cx="37" cy="31" r="4"/>
-    <line class="bot-antenna" x1="18" y1="48" x2="14" y2="54"/>
-    <line class="bot-antenna" x1="42" y1="48" x2="46" y2="54"/>
-  </svg>
-</div>
-
+<footer class="site-footer">© <span id="year"></span> Prasanna Agarwal</footer>
 <script src="script.js"></script>
 </body>
 </html>
